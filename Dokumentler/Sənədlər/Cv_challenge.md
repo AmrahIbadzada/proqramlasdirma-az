@@ -13,19 +13,19 @@ Proqramçı CV-si standart bir CV-dən fərqlidir. İşəgötürənlər teknik b
 ## CV Hazırlamazdan Əvvəl Olması Gərəkənlər
 
 ### Mütləq Vacib
-- [ ] **GitHub hesabı** — ən azı 3-5 tamamlanmış layihə
-- [ ] Her layihədə **README.md** — nə edir, hansı texnologiya, canlı link
+- [ ] **GitHub hesabı** - ən azı 3-5 tamamlanmış layihə
+- [ ] Her layihədə **README.md** - nə edir, hansı texnologiya, canlı link
 - [ ] **Portfolio saytı** (optional amma çox tövsiyə edilir)
-- [ ] **LinkedIn profili** — GitHub-a link ver
+- [ ] **LinkedIn profili** - GitHub-a link ver
 
 ### Yaxşı Olar
-- [ ] **Canlı demo linklər** (Netlify, Vercel, Render — hamısı pulsuz)
+- [ ] **Canlı demo linklər** (Netlify, Vercel, Render - hamısı pulsuz)
 - [ ] Ən azı bir **açıq mənbə töhfəsi** (PR, issue)
-- [ ] **Texniki blog** (Dev.to, Hashnode, Medium — pulsuz)
+- [ ] **Texniki blog** (Dev.to, Hashnode, Medium - pulsuz)
 
 ---
 
-## CV Strukturu — Proqramçı üçün
+## CV Strukturu - Proqramçı üçün
 
 ### 1. Başlıq / Contact
 
@@ -37,14 +37,14 @@ Ad Soyad
 
 **Nə yazma:**
 - X Şəkil (Şirkətdən şirkətə, ölkədən ölkəyə dəyişə bilər)
-- X Doğum tarixi, nikah statusu
+- X Doğum tarixi, evlilik statusu
 - X Ev ünvanının tam detalları
 
 ---
 
 ### 2. Texniki Bacarıqlar (Skills)
 
-Dürüst ol — yalnız həqiqətən bildiklərini yaz.
+Dürüst ol - yalnız həqiqətən bildiklərini yaz.
 
 **Format nümunəsi:**
 ```
@@ -58,22 +58,22 @@ Alətlər:       VS Code, Postman, Figma
 ```
 
 **Nə yazma:**
-- X "Microsoft Word" — əsas hesab edilir
-- X Heç bilmədiyin texnologiyalar — müsahibdə bilinəcək
-- X "Internet istifadəsi" — bu 2026-da CV-yə yazılmır
+- X "Microsoft Word" - əsas hesab edilir
+- X Heç bilmədiyin texnologiyalar - müsahibdə bilinəcək
+- X "Internet istifadəsi" - bu 2026-da CV-yə yazılmır
 
 ---
 
-### 3. Layihələr (Projects) — Ən Önəmli Hissə
+### 3. Layihələr (Projects) - Ən Önəmli Hissə
 
-Universitetin yoxdursa BURA ən güclü hissən olmalıdır.
+Universitetin yoxdursa BURA ən güclü hissən olmalıdır. Unutma ki, universiteti bitirmədən də bu sahədə işləyən və uğur qazanan insanlar var.
 
 **Format:**
 ```
   Layihə Adı | Tech Stack | [GitHub] [Demo]
-   • Nə qurduğun — konkret, fəaliyyətyönümlü cümlələr
-   • Texniki detallar — hansı problemi həll etdi
-   • Nəticə/Ölçüm — mümkün olarsa rəqəm ver
+   • Nə qurduğun - konkret, fəaliyyətyönümlü cümlələr
+   • Texniki detallar - hansı problemi həll etdi
+   • Nəticə/Ölçüm - mümkün olarsa rəqəm ver
 ```
 
 **Yaxşı nümunə:**
@@ -98,7 +98,7 @@ E-Ticarət Saytı
 ### 4. İş Təcrübəsi (əgər varsa)
 
 ```
-  Şirkət Adı — Junior Frontend Developer
+  Şirkət Adı - Junior Frontend Developer
    Yanvar 2024 – Bu günə qədər | Bakı, Azərbaycan
    • React ilə müştəri portalu yaratdım (10,000+ aktiv istifadəçi)
    • Page load vaxtını 40% azaltdım lazy loading tətbiq edərək
@@ -121,9 +121,9 @@ E-Ticarət Saytı
     X Universiteti - İnformatika Mühəndisliyi
    2020 – 2024 | GPA: 3.8/4.0 (əgər yaxşıdırsa)
 
-📜 Google IT Automation with Python — Coursera, 2023
-📜 AWS Cloud Practitioner (CLF-C02) — Amazon, 2024
-📜 freeCodeCamp Responsive Web Design — 2022
+📜 Google IT Automation with Python - Coursera, 2023
+📜 AWS Cloud Practitioner (CLF-C02) - Amazon, 2024
+📜 freeCodeCamp Responsive Web Design - 2022
 ```
 
 ---
@@ -142,14 +142,14 @@ E-Ticarət Saytı
 
 ---
 
-##  ATS (Applicant Tracking System) — Avtomatik Seçim Sistemi
+##  ATS (Applicant Tracking System) - Avtomatik Seçim Sistemi
 
 Böyük şirkətlər CV-ləri avtomatik sistem ilə süzgəcdən keçirir. ATS-i keçmək üçün:
 
 - **İş elanındaki açar sözləri** CV-yə əlavə et (dürüstlüklə)
-- **Sadə format** — Cədvəl, rəngli qrafika, şəkil qoyma (ATS oxuya bilmir)
-- **.PDF kimi göndər** — Word faylı format sındırır
-- **1 səhifə** — 5 ildən az təcrübə üçün
+- **Sadə format** - Cədvəl, rəngli qrafika, şəkil qoyma (ATS oxuya bilmir)
+- **.PDF kimi göndər** - Word faylı format sındırır
+- **1 səhifə** - 5 ildən az təcrübə üçün
 
 ---
 
@@ -159,10 +159,10 @@ Hər şirkətə fərqli, personallaşdırılmış cover letter yaz. Şablon mesa
 
 **Struktur:**
 ```
-1. Giriş (2 cümlə) — Hansı vəzifə üçün müraciət etdiyini və niyə bu şirkəti seçdiyini yaz
-2. Dəyərin (3-4 cümlə) — Ən güclü layihən/bacarığınla nə edə bilərsən
-3. Maraq (1-2 cümlə) — Şirkət haqqında konkret bir şeyi bəyəndiyini qeyd et
-4. Çağırış (1 cümlə) — Müsahibə üçün hazır olduğunu bil
+1. Giriş (2 cümlə) - Hansı vəzifə üçün müraciət etdiyini və niyə bu şirkəti seçdiyini yaz
+2. Dəyərin (3-4 cümlə) - Ən güclü layihən/bacarığınla nə edə bilərsən
+3. Maraq (1-2 cümlə) - Şirkət haqqında konkret bir şeyi bəyəndiyini qeyd et
+4. Çağırış (1 cümlə) - Müsahibə üçün hazır olduğunu bil
 ```
 
 ---
@@ -188,25 +188,25 @@ Hər şirkətə fərqli, personallaşdırılmış cover letter yaz. Şablon mesa
 
 ##  Pulsuz CV Şablonları
 
-- [FlowCV](https://flowcv.com) — Developer üçün xüsusi şablonlar ⭐
-- [Resume.io](https://resume.io) — Müasir dizaynlar
-- [Overleaf (LaTeX)](https://overleaf.com) — Texniki CV üçün ən professional ⭐
-- [Canva](https://canva.com) — Vizual amma ATS-i keçmir, ehtiyatlı ol
+- [FlowCV](https://flowcv.com) - Developer üçün xüsusi şablonlar ⭐
+- [Resume.io](https://resume.io) - Müasir dizaynlar
+- [Overleaf (LaTeX)](https://overleaf.com) - Texniki CV üçün ən professional ⭐
+- [Canva](https://canva.com) - Vizual amma ATS-i keçmir, ehtiyatlı ol
 
 ---
 
 ##  Faydalı Qaynaqlar
 
-- [CV Review — r/cscareerquestions](https://reddit.com/r/cscareerquestions) — CV-ni toplulukta paylaş, rəy al
-- [Tech Interview Handbook](https://github.com/yangshun/tech-interview-handbook) — CV + müsahib ⭐
-- [Resume Worded](https://resumeworded.com) — CV-ni avtomatik qiymətləndir (pulsuz)
-- [Jobscan](https://jobscan.co) — CV-ni iş elanı ilə müqayisə et (ATS uyğunluğu)
+- [CV Review - r/cscareerquestions](https://reddit.com/r/cscareerquestions) - CV-ni icmada paylaş, rəy al
+- [Tech Interview Handbook](https://github.com/yangshun/tech-interview-handbook) - CV + müsahib ⭐
+- [Resume Worded](https://resumeworded.com) - CV-ni avtomatik qiymətləndir (pulsuz)
+- [Jobscan](https://jobscan.co) - CV-ni iş elanı ilə müqayisə et (ATS uyğunluğu)
 
 ---
 
 ##  Son Məsləhət
 
-**Hər başvuruya xüsusi CV göndər** — Bir neçə müxtəlif versiya hazırla:
+**Hər başvuruya xüsusi CV göndər** - Bir neçə müxtəlif versiya hazırla:
 - Frontend Developer üçün versiya
 - Backend Developer üçün versiya
 - Full-Stack / Generalist versiya
@@ -215,4 +215,4 @@ Hər şirkətə fərqli, personallaşdırılmış cover letter yaz. Şablon mesa
 
 ---
 
-> 📅 Son yenilənmə: Fevral 2026
+> 📅 Son yenilənmə: Iyul 2026
