@@ -190,6 +190,7 @@ Hər şirkətə fərqli, personallaşdırılmış cover letter yaz. Şablon mesa
 
 - [FlowCV](https://flowcv.com) - Developer üçün xüsusi şablonlar ⭐
 - [Resume.io](https://resume.io) - Müasir dizaynlar
+- [Novoresume].(https://novoresume.com) - ATS-uyğun peşəkar CV şablonları
 - [Overleaf (LaTeX)](https://overleaf.com) - Texniki CV üçün ən professional ⭐
 - [Canva](https://canva.com) - Vizual amma ATS-i keçmir, ehtiyatlı ol
 
